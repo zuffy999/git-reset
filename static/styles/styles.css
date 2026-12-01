@@ -228,6 +228,8 @@ img {
 
 .feature-card {
     box-sizing: border-box;
+    width: 295px;
+    min-height: 77px;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -280,4 +282,122 @@ img {
     line-height: 17px;
     color: #FFFFFF;
     opacity: 0.8;
+}
+/* Dedicated Doctor Section */
+
+.dedicated-doctor-section {
+    padding: 120px 0;
+    background-color: #FFFFFF;
+}
+
+.dedicated-doctor-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+/* Ліва колонка */
+
+.dedicated-doctor-media {
+    position: relative;
+    width: 50%;
+    max-width: 650px;
+    flex-shrink: 0;
+}
+
+.dedicated-doctor-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.2 / 1;
+    object-fit: cover;
+    border-radius: 40px;
+    filter: sepia(10%) saturate(75%);
+}
+
+/* Декоративні плюсики */
+
+.doctor-plus {
+    position: absolute;
+    z-index: 2;
+    animation: doctor-plus-float 4s ease-in-out infinite;
+}
+
+.doctor-plus-one {
+    width: 45px;
+    left: -45px;
+    top: 28%;
+}
+
+.doctor-plus-two {
+    width: 85px;
+    left: 20%;
+    bottom: -45px;
+    animation-delay: 0.5s;
+}
+
+.doctor-plus-three {
+    width: 55px;
+    right: -35px;
+    top: 65%;
+    animation-delay: 1s;
+}
+
+.doctor-plus-four {
+    width: 25px;
+    right: 30%;
+    top: -40px;
+    animation-delay: 1.5s;
+}
+
+/* Анімація плюсиків */
+
+@keyframes doctor-plus-float {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(15deg);
+    }
+}
+
+/* Права колонка */
+
+.dedicated-doctor-info {
+    flex: 1;
+    max-width: 580px;
+}
+
+.dedicated-doctor-subtitle {
+    display: inline-block;
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #00BFA5;
+    margin-bottom: 12px;
+}
+
+.dedicated-doctor-title {
+    font-family: "Poppins", sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.5;
+    color: #031432;
+    margin-bottom: 20px;
+}
+
+.dedicated-doctor-text {
+    font-family: "Sora", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #6C87AE;
+    margin-bottom: 32px;
+}
+
+.dedicated-doctor-button {
+    padding: 18px 32px;
+    font-size: 18px;
 }
