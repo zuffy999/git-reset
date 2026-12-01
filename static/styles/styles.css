@@ -529,3 +529,135 @@ img {
     width: 19px;
     animation-direction: reverse;
 }
+
+/* Services Section */
+.services-section {
+    padding: 120px 0 80px;
+}
+
+.services-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.services-info {
+    flex: 0 1 460px;
+}
+
+.services-subtitle {
+    display: inline-block;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 33px;
+    color: #00BFA5;
+}
+
+.services-title {
+    margin-top: 12px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 48px;
+    color: #031432;
+}
+
+.services-text {
+    margin-top: 16px;
+    margin-bottom: 28px;
+    font-family: "Sora", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #6C87AE;
+}
+
+.services-button {
+    gap: 10px;
+}
+
+/* Правая часть с орбитами и 3D-иконками */
+/* Правая часть с иллюстрацией и 3D-иконками */
+.services-media {
+    position: relative;
+    width: 480px;
+    height: 480px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.services-illustration {
+    position: relative;
+    z-index: 2;
+    width: 460px;
+    height: auto;
+}
+
+.services-icon {
+    position: absolute;
+    z-index: 3;
+    transition: transform 0.3s ease;
+}
+
+.services-icon:hover {
+    transform: scale(1.08);
+}
+
+.services-icon-pills {
+    width: 135px;
+    top: 15px;
+    left: -10px;
+}
+
+.services-icon-dna {
+    width: 85px;
+    top: 140px;
+    right: 8px;
+}
+
+.services-icon-female {
+    width: 130px;
+    bottom: -15px;
+    left: 55px;
+}
+
+.services-icon-stethoscope {
+    width: 105px;
+    bottom: 10px;
+    right: 20px;
+}
+
+@media (max-width: 1024px) {
+    .services-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .services-info {
+        flex-basis: auto;
+        max-width: 485px;
+    }
+
+    .services-media {
+        width: 360px;
+        height: 360px;
+    }
+
+    .services-orbit-outer {
+        width: 340px;
+        height: 340px;
+    }
+
+    .services-orbit-inner {
+        width: 280px;
+        height: 280px;
+    }
+
+    .services-illustration {
+        width: 230px;
+    }
+}
