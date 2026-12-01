@@ -655,3 +655,89 @@ img {
     .services-top { flex-direction: column; }
     .services-grid { justify-content: center; }
 }
+
+/* why doctor */
+.why {
+    max-width: 1012px;
+    margin: 0 auto;
+    padding: 120px 0 0;
+    text-align: center;
+}
+
+.why-title {
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 33px;
+    color: #031432;
+}
+
+.why-player {
+    position: relative;
+    height: 567px;
+    margin-top: 32px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #BFD9FA 0%, #8EB9F5 100%);
+}
+
+.why-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100px;
+    height: 100px;
+    transform: translate(-50%, -50%);
+    border: 0;
+    border-radius: 50%;
+    background: #FFFFFF;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.why-heading {
+    margin: 64px auto 0;
+    max-width: 800px;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 48px;
+    color: #031432;
+}
+
+.why-text {
+    margin: 16px auto 0;
+    max-width: 843px;
+    font-size: 16px;
+    line-height: 22px;
+    color: #6C87AE;
+}
+
+.why-list {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    margin-top: 40px;
+}
+
+.why-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: #031432;
+}
+
+.why-item-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(109deg, #3A8EF6 10.84%, #6F3AFA 196.74%);
+}
+
+@media (max-width: 1100px) {
+    .why { padding: 80px 24px 0; }
+    .why-player { height: 320px; }
+    .why-list { flex-direction: column; align-items: center; gap: 16px; }
+}
