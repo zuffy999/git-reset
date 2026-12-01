@@ -228,22 +228,20 @@ img {
 
 .feature-card {
     box-sizing: border-box;
-    width: 295px;
-    min-height: 77px;
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 12px;
     padding: 8px 18px;
-    border-radius: 12px;
-    background: linear-gradient(96.14deg, #1678F2 -10.84%, #4095FF 196.74%);
-    box-shadow: 0px 12px 28px rgba(22, 120, 242, 0.22);
+    border-radius: 8px;
+    background: linear-gradient(109deg, #3A8EF6 10.84%, #6F3AFA 196.74%);
+    box-shadow: 0px 8px 23px rgba(65, 132, 247, 0.24);
     color: #FFFFFF;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .feature-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0px 16px 32px rgba(22, 120, 242, 0.3);
+    box-shadow: 0px 12px 28px rgba(65, 132, 247, 0.4);
 }
 
 .feature-card-icon {
@@ -257,25 +255,29 @@ img {
 
 .feature-card-content {
     width: 172px;
-    min-height: 61px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+}
+
+.feature-card:nth-child(2) .feature-card-content {
+    width: 209px;
+}
+
+.feature-card:nth-child(3) .feature-card-content {
+    width: 170px;
 }
 
 .feature-card-title {
-    font-family: "Poppins", sans-serif;
+    font-family: "Sora", sans-serif;
     font-weight: 600;
-    font-size: 16px;
-    line-height: 1.25;
+    font-size: 18px;
+    line-height: 27px;
     color: #FFFFFF;
-    margin-bottom: 4px;
 }
 
 .feature-card-text {
     font-family: "Sora", sans-serif;
     font-weight: 400;
-    font-size: 11px;
-    line-height: 1.4;
-    color: rgba(255, 255, 255, 0.85);
+    font-size: 12px;
+    line-height: 17px;
+    color: #FFFFFF;
+    opacity: 0.8;
 }
