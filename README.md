@@ -147,7 +147,7 @@ git-reset/
 git checkout -b fix/readme          # окрема гілка
 # ...правки...
 git add .
-git commit -m "docs: переписати README"
+git commit -m "docs: update README"
 git push -u origin fix/readme
 ```
 
@@ -158,7 +158,7 @@ git push -u origin fix/readme
 - [ ] замінити `href="#"` на реальні якорі (`#services`, `#contact`);
 - [ ] додати `alt` до всіх зображень (зараз частина порожня);
 - [ ] винести кольори й відступи в CSS-змінні;
-- [ ] додати `<meta name="description">` — зараз `title` сторінки — просто «My Website»;
+- [x] додати `<meta name="description">` та оновити `<title>` (`Doctor — Dr. Matthew Anderson`);
 - [ ] замінити lorem ipsum на реальний текст.
 
 ## Автори
