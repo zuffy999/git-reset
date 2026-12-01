@@ -838,3 +838,73 @@ img {
     .reviews-list { flex-wrap: wrap; }
     .review-card { flex: 1 1 260px; }
 }
+
+/* footer */
+.footer {
+    margin-top: 120px;
+    padding-top: 64px;
+    background: #FFFFFF;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-address {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 24px;
+    color: #6C87AE;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #EAF3FF;
+}
+
+.footer-column-title {
+    font-weight: 600;
+    font-size: 18px;
+    color: #031432;
+}
+
+.footer-column ul {
+    margin-top: 16px;
+}
+
+.footer-column li + li {
+    margin-top: 10px;
+}
+
+.footer-column a {
+    font-size: 14px;
+    color: #6C87AE;
+    text-decoration: none;
+}
+
+.footer-bottom {
+    margin-top: 48px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    border-top: 1px solid #E3ECF8;
+    text-align: center;
+    font-size: 14px;
+    color: #6C87AE;
+}
+
+@media (max-width: 800px) {
+    .footer-container { flex-direction: column; }
+}
