@@ -287,8 +287,8 @@ img {
     color: #FFFFFF;
     opacity: 0.8;
 }
-/* Dedicated Doctor Section */
 
+/* Dedicated Doctor Section */
 .dedicated-doctor-section {
     padding: 257px 0 50px;
 }
@@ -303,7 +303,6 @@ img {
 }
 
 /* Ліва колонка */
-
 .dedicated-doctor-media {
     position: relative;
     width: 486px;
@@ -317,7 +316,6 @@ img {
 }
 
 /* Декоративні плюсики */
-
 .doctor-plus {
     position: absolute;
     z-index: 2;
@@ -352,7 +350,6 @@ img {
 }
 
 /* Анімація плюсиків */
-
 @keyframes doctor-plus-float {
     0%, 100% {
         transform: translateY(0) rotate(0deg);
@@ -364,7 +361,6 @@ img {
 }
 
 /* Права колонка */
-
 .dedicated-doctor-info {
     flex: 0 1 485px;
     min-width: 0;
@@ -571,31 +567,56 @@ img {
     color: #6C87AE;
 }
 
+/* Services Visual Illustration & 3D Icons */
 .services-visual {
     position: relative;
-    flex: 0 0 440px;
-    height: 440px;
+    width: 480px;
+    height: 480px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.services-ring {
+.services-illustration {
+    position: relative;
+    z-index: 2;
+    width: 460px;
+    height: auto;
+}
+
+.services-icon {
     position: absolute;
-    border-radius: 50%;
-    border: 5px dashed #00BFA5;
+    z-index: 3;
+    transition: transform 0.3s ease;
 }
 
-.services-ring-outer {
-    inset: 0;
+.services-icon:hover {
+    transform: scale(1.08);
 }
 
-.services-ring-inner {
-    inset: 36px;
+.services-icon-pills {
+    width: 135px;
+    top: 15px;
+    left: -10px;
 }
 
-.services-visual-center {
-    position: absolute;
-    inset: 96px;
-    border-radius: 50%;
-    background: #D9F2F4;
+.services-icon-dna {
+    width: 85px;
+    top: 140px;
+    right: 8px;
+}
+
+.services-icon-female {
+    width: 130px;
+    bottom: -15px;
+    left: 55px;
+}
+
+.services-icon-stethoscope {
+    width: 105px;
+    bottom: 10px;
+    right: 20px;
 }
 
 .services-grid {
@@ -654,6 +675,13 @@ img {
     .services { padding: 80px 24px; }
     .services-top { flex-direction: column; }
     .services-grid { justify-content: center; }
+    .services-visual {
+        width: 360px;
+        height: 360px;
+    }
+    .services-illustration {
+        width: 340px;
+    }
 }
 
 /* why doctor */
