@@ -12,6 +12,10 @@ h1, h2, h3, h4, h5, h6 {
     font-style: normal;
 }
 
+body {
+    background-color: #F9FBFC;
+}
+
 img {
     max-width: 100%;
 }
@@ -286,33 +290,30 @@ img {
 /* Dedicated Doctor Section */
 
 .dedicated-doctor-section {
-    padding: 120px 0;
-    background-color: #FFFFFF;
+    padding: 257px 0 50px;
 }
 
 .dedicated-doctor-content {
+    max-width: 1095px;
+    padding: 0;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 80px;
+    justify-content: center;
+    gap: 124px;
 }
 
 /* Ліва колонка */
 
 .dedicated-doctor-media {
     position: relative;
-    width: 50%;
-    max-width: 650px;
+    width: 486px;
     flex-shrink: 0;
 }
 
 .dedicated-doctor-image {
     display: block;
-    width: 100%;
-    aspect-ratio: 1.2 / 1;
-    object-fit: cover;
-    border-radius: 40px;
-    filter: sepia(10%) saturate(75%);
+    width: 486px;
+    height: auto;
 }
 
 /* Декоративні плюсики */
@@ -324,29 +325,29 @@ img {
 }
 
 .doctor-plus-one {
-    width: 45px;
-    left: -45px;
-    top: 28%;
+    width: 39px;
+    left: -44px;
+    top: 101px;
 }
 
 .doctor-plus-two {
-    width: 85px;
-    left: 20%;
-    bottom: -45px;
+    width: 97px;
+    left: 78px;
+    top: 363px;
     animation-delay: 0.5s;
 }
 
 .doctor-plus-three {
-    width: 55px;
-    right: -35px;
-    top: 65%;
+    width: 53px;
+    left: 490px;
+    top: 256px;
     animation-delay: 1s;
 }
 
 .doctor-plus-four {
-    width: 25px;
-    right: 30%;
-    top: -40px;
+    width: 29px;
+    left: 296px;
+    top: -36px;
     animation-delay: 1.5s;
 }
 
@@ -365,8 +366,8 @@ img {
 /* Права колонка */
 
 .dedicated-doctor-info {
-    flex: 1;
-    max-width: 580px;
+    flex: 0 1 485px;
+    min-width: 0;
 }
 
 .dedicated-doctor-subtitle {
@@ -374,32 +375,46 @@ img {
     font-family: "Poppins", sans-serif;
     font-size: 22px;
     font-weight: 500;
-    line-height: 1.5;
+    line-height: 25px;
     color: #00BFA5;
-    margin-bottom: 12px;
 }
 
 .dedicated-doctor-title {
+    margin-top: 13px;
     font-family: "Poppins", sans-serif;
-    font-size: 38px;
-    font-weight: 700;
-    line-height: 1.5;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 48px;
     color: #031432;
-    margin-bottom: 20px;
 }
 
 .dedicated-doctor-text {
+    margin-top: 14px;
+    margin-bottom: 22px;
     font-family: "Sora", sans-serif;
     font-size: 16px;
     font-weight: 400;
-    line-height: 1.7;
+    line-height: 24px;
     color: #6C87AE;
-    margin-bottom: 32px;
 }
 
 .dedicated-doctor-button {
-    padding: 18px 32px;
+    gap: 8px;
+    font-family: "Poppins", sans-serif;
     font-size: 18px;
+}
+
+@media (max-width: 1100px) {
+    .dedicated-doctor-content {
+        flex-direction: column;
+        gap: 80px;
+    }
+
+    .dedicated-doctor-info {
+        flex-basis: auto;
+        width: 100%;
+        max-width: 485px;
+    }
 }
 
 /* Блок записи на прийом */
