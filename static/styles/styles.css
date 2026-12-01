@@ -530,6 +530,7 @@ img {
     animation-direction: reverse;
 }
 
+<<<<<<< HEAD
 /* Services Section */
 .services-section {
     padding: 120px 0 80px;
@@ -552,12 +553,40 @@ img {
     font-weight: 500;
     font-size: 22px;
     line-height: 33px;
+=======
+/* services */
+.services {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 120px 0 80px;
+}
+
+.services-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.services-info {
+    flex: 0 1 430px;
+}
+
+.services-subtitle {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+>>>>>>> origin/main
     color: #00BFA5;
 }
 
 .services-title {
     margin-top: 12px;
+<<<<<<< HEAD
     font-family: "Poppins", sans-serif;
+=======
+>>>>>>> origin/main
     font-weight: 600;
     font-size: 32px;
     line-height: 48px;
@@ -565,15 +594,21 @@ img {
 }
 
 .services-text {
+<<<<<<< HEAD
     margin-top: 16px;
     margin-bottom: 28px;
     font-family: "Sora", sans-serif;
     font-weight: 400;
     font-size: 16px;
+=======
+    margin: 14px 0 22px;
+    font-size: 14px;
+>>>>>>> origin/main
     line-height: 24px;
     color: #6C87AE;
 }
 
+<<<<<<< HEAD
 .services-button {
     gap: 10px;
 }
@@ -585,11 +620,133 @@ img {
     width: 480px;
     height: 480px;
     flex-shrink: 0;
+=======
+.services-visual {
+    position: relative;
+    flex: 0 0 440px;
+    height: 440px;
+}
+
+.services-ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 5px dashed #00BFA5;
+}
+
+.services-ring-outer {
+    inset: 0;
+}
+
+.services-ring-inner {
+    inset: 36px;
+}
+
+.services-visual-center {
+    position: absolute;
+    inset: 96px;
+    border-radius: 50%;
+    background: #D9F2F4;
+}
+
+.services-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 36px;
+    margin-top: 110px;
+}
+
+.service-card {
+    box-sizing: border-box;
+    width: 346px;
+    height: 461px;
+    padding: 24px 32px 32px;
+    background: #FFFFFF;
+    border-radius: 24px;
+    box-shadow: 0 8px 40px rgba(58, 142, 246, 0.08);
+}
+
+.service-card-image {
+    height: 200px;
+    border-radius: 16px;
+    background: #EAF3FF center / contain no-repeat;
+}
+
+.service-card-image-general { background-image: url("../images/services/general.png"); }
+.service-card-image-pediatrics { background-image: url("../images/services/pediatrics.png"); }
+.service-card-image-nutritional { background-image: url("../images/services/nutritional.png"); }
+.service-card-image-cardiology { background-image: url("../images/services/cardiology.png"); }
+.service-card-image-ophthalmology { background-image: url("../images/services/ophthalmology.png"); }
+.service-card-image-orthopedics { background-image: url("../images/services/orthopedics.png"); }
+
+.service-card-title {
+    margin-top: 16px;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 36px;
+    color: #031432;
+}
+
+.service-card-text {
+    margin: 8px 0 24px;
+    font-size: 14px;
+    line-height: 20px;
+    color: #6C87AE;
+}
+
+.service-card-button {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+    height: 56px;
+}
+
+@media (max-width: 1100px) {
+    .services { padding: 80px 24px; }
+    .services-top { flex-direction: column; }
+    .services-grid { justify-content: center; }
+}
+
+/* why doctor */
+.why {
+    max-width: 1012px;
+    margin: 0 auto;
+    padding: 120px 0 0;
+    text-align: center;
+}
+
+.why-title {
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 33px;
+    color: #031432;
+}
+
+.why-player {
+    position: relative;
+    height: 567px;
+    margin-top: 32px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #BFD9FA 0%, #8EB9F5 100%);
+}
+
+.why-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100px;
+    height: 100px;
+    transform: translate(-50%, -50%);
+    border: 0;
+    border-radius: 50%;
+    background: #FFFFFF;
+    cursor: pointer;
+>>>>>>> origin/main
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
+<<<<<<< HEAD
 .services-illustration {
     position: relative;
     z-index: 2;
@@ -661,3 +818,218 @@ img {
         width: 230px;
     }
 }
+=======
+.why-heading {
+    margin: 64px auto 0;
+    max-width: 800px;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 48px;
+    color: #031432;
+}
+
+.why-text {
+    margin: 16px auto 0;
+    max-width: 843px;
+    font-size: 16px;
+    line-height: 22px;
+    color: #6C87AE;
+}
+
+.why-list {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    margin-top: 40px;
+}
+
+.why-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    color: #031432;
+}
+
+.why-item-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(109deg, #3A8EF6 10.84%, #6F3AFA 196.74%);
+}
+
+@media (max-width: 1100px) {
+    .why { padding: 80px 24px 0; }
+    .why-player { height: 320px; }
+    .why-list { flex-direction: column; align-items: center; gap: 16px; }
+}
+
+/* reviews */
+.reviews {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 120px 0 0;
+    text-align: center;
+}
+
+.reviews-title {
+    max-width: 676px;
+    margin: 0 auto;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 48px;
+    color: #031432;
+}
+
+.reviews-text {
+    max-width: 600px;
+    margin: 16px auto 0;
+    font-size: 16px;
+    line-height: 24px;
+    color: #6C87AE;
+}
+
+.reviews-slider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 48px;
+}
+
+.reviews-arrow {
+    flex: 0 0 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: #FFFFFF;
+    box-shadow: 0 4px 20px rgba(58, 142, 246, 0.15);
+    font-size: 26px;
+    line-height: 1;
+    color: #3A8EF6;
+    cursor: pointer;
+}
+
+.reviews-list {
+    display: flex;
+    gap: 24px;
+}
+
+.review-card {
+    flex: 1 1 0;
+    padding: 32px 20px;
+    background: #FFFFFF;
+    border-radius: 24px;
+    box-shadow: 0 8px 40px rgba(58, 142, 246, 0.08);
+}
+
+.review-avatar {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: linear-gradient(109deg, #3A8EF6 10.84%, #6F3AFA 196.74%);
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 72px;
+    color: #FFFFFF;
+}
+
+.review-text {
+    margin: 20px 0;
+    font-size: 14px;
+    line-height: 22px;
+    color: #6C87AE;
+}
+
+.review-name {
+    font-weight: 600;
+    font-size: 18px;
+    color: #031432;
+}
+
+.review-role {
+    display: block;
+    margin-top: 4px;
+    font-size: 14px;
+    color: #00BFA5;
+}
+
+@media (max-width: 1100px) {
+    .reviews { padding: 80px 24px 0; }
+    .reviews-list { flex-wrap: wrap; }
+    .review-card { flex: 1 1 260px; }
+}
+
+/* footer */
+.footer {
+    margin-top: 120px;
+    padding-top: 64px;
+    background: #FFFFFF;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-address {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 24px;
+    color: #6C87AE;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #EAF3FF;
+}
+
+.footer-column-title {
+    font-weight: 600;
+    font-size: 18px;
+    color: #031432;
+}
+
+.footer-column ul {
+    margin-top: 16px;
+}
+
+.footer-column li + li {
+    margin-top: 10px;
+}
+
+.footer-column a {
+    font-size: 14px;
+    color: #6C87AE;
+    text-decoration: none;
+}
+
+.footer-bottom {
+    margin-top: 48px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    border-top: 1px solid #E3ECF8;
+    text-align: center;
+    font-size: 14px;
+    color: #6C87AE;
+}
+
+@media (max-width: 800px) {
+    .footer-container { flex-direction: column; }
+}
+>>>>>>> origin/main
